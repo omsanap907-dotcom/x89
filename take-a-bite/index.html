@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Take a Bite — Stall Order</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app">
+<header><div><p class="eyebrow">GREENFIELDS FOODS</p><h1>Take a Bite <span>Snacks</span></h1></div><button id="clear" class="ghost">Clear order</button></header>
+<div class="toolbar"><input id="search" placeholder="Search menu…" autocomplete="off"><div id="cats" class="cats"></div></div>
+<section id="menu" class="menu"></section>
+<footer class="cartbar"><div><small id="count">0 items</small><strong id="total">₹0</strong></div><button id="checkout">View order <span id="cartcount">0</span></button></footer>
+<section id="cart" class="cart hidden"><div class="carthead"><h2>Your order</h2><button id="closecart" class="ghost">Back to menu</button></div><div id="cartitems"></div><div class="bill"><span>Total</span><strong id="carttotal">₹0</strong></div><div class="payment"><button data-pay="Cash" class="pay active">Cash</button><button data-pay="UPI" class="pay">UPI</button></div><button id="place" class="place">Place order</button></section>
+<section id="success" class="success hidden"><div class="check">✓</div><h2>Order placed!</h2><p id="successdetail"></p><button id="neworder" class="place">New order</button></section>
+</main><script src="app.js"></script></body></html>
